@@ -1,0 +1,15 @@
+{
+  "name": "stellar-agent-pay",
+  "version": "1.0.0",
+  "description": "An MCP server that gives an AI agent a Stellar wallet with a spending policy",
+  "type": "module",
+  "main": "src/mcp-server.js",
+  "scripts": {
+    "test": "node --test test/",
+    "demo": "node scripts/demo.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@stellar/stellar-sdk": "^13.0.0"
+  }
+}
